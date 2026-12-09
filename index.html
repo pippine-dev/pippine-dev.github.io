@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHIRASU STUDIO — みんなが楽しめるiOSゲーム＆アプリ開発スタジオ</title>
+  <meta name="description" content="SHIRASU STUDIOは、みんなが楽しめるゲームや毎日を楽しくするiOSアプリを開発しているインディー開発スタジオです。アプリ「刹那-SETSUNA-」配信中。" />
+  <meta property="og:title" content="SHIRASU STUDIO — Independent iOS App & Game Studio" />
+  <meta property="og:description" content="みんなが楽しめるゲームやiOSアプリを開発しています。「刹那-SETSUNA-」App Storeにて配信中。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="log.jpeg" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230B0B0F'/><path d='M30 62 C36 42, 64 42, 70 62' stroke='%23ffffff' stroke-width='7' fill='none' stroke-linecap='round'/><circle cx='50' cy='36' r='6' fill='%2338BDF8'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="brand" aria-label="SHIRASU STUDIO ホーム">
+        <img src="log.jpeg" alt="SHIRASU STUDIO" class="brand-logo" />
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#apps">アプリ</a>
+        <a href="#craft">こだわり</a>
+        <a href="#about">開発者について</a>
+        <a href="#contact">サポート</a>
+      </nav>
+
+      <a href="https://apps.apple.com/jp/app/%E5%88%B9%E9%82%A3-setsuna/id6843260468" target="_blank" rel="noopener noreferrer" class="nav-cta">
+        <span>App Store</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Full-Width Studio Logo Banner -->
+    <section class="logo-banner" aria-label="SHIRASU STUDIO">
+      <div class="logo-banner-inner" id="logoBannerInner">
+        <img src="log.jpeg" alt="SHIRASU STUDIO - しらす スタジオ -" class="logo-banner-img" />
+      </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>iOS ゲーム &amp; アプリ開発スタジオ — SHIRASU STUDIO</span>
+        </div>
+
+        <h1 class="hero-title">
+          みんなが楽しめる、<br />
+          <span class="gradient-text">ゲームとアプリを。</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          <strong>SHIRASU STUDIO</strong> は、年齢や経験を問わずみんなが楽しめるゲームや、毎日をちょっと楽しく便利にするiOSアプリを開発している個人開発スタジオです。開いた瞬間にワクワクする心地よい操作感と、シンプルで遊びやすい体験を大切にものづくりをしています。
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://apps.apple.com/jp/app/%E5%88%B9%E9%82%A3-setsuna/id6843260468" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34"/></svg>
+            <span>「刹那-SETSUNA-」を見る</span>
+          </a>
+          <a href="#about" class="btn btn-secondary">
+            <span>スタジオについて</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-value">Games &amp; Apps</span>
+            <span class="metric-label">みんなが楽しめる体験</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <span class="metric-value">iOS Native</span>
+            <span class="metric-label">軽快で気持ちいい操作感</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric">
+            <span class="metric-value">Simple UI</span>
+            <span class="metric-label">誰でもすぐ遊べる設計</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive iPhone Showcase with Real App Store Screenshot -->
+      <div class="hero-visual reveal delay-1">
+        <div class="iphone-frame" id="iphoneFrame">
+          <div class="iphone-bezel iphone-bezel-real">
+            <div class="dynamic-island dynamic-island-overlay">
+              <span class="island-camera"></span>
+            </div>
+            <img
+              src="assets/setsuna-ss1.jpg"
+              alt="刹那-SETSUNA- ゲーム画面"
+              class="iphone-real-screen"
+              id="heroScreenImg"
+            />
+          </div>
+          <div class="hero-ss-dots" aria-label="スクリーンショット切り替え">
+            <button type="button" class="ss-dot active" data-src="assets/setsuna-ss1.jpg" aria-label="画面1"></button>
+            <button type="button" class="ss-dot" data-src="assets/setsuna-ss2.jpg" aria-label="画面2"></button>
+            <button type="button" class="ss-dot" data-src="assets/setsuna-ss3.jpg" aria-label="画面3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Driven Kinetic Typography Band -->
+    <div class="kinetic-band" aria-hidden="true">
+      <div class="kinetic-track" id="kineticTrack">
+        <span>SHIRASU STUDIO</span>
+        <span class="kinetic-dot">✦</span>
+        <span>SHIRASU STUDIO</span>
+        <span class="kinetic-dot">✦</span>
+        <span>SHIRASU STUDIO</span>
+        <span class="kinetic-dot">✦</span>
+        <span>SHIRASU STUDIO</span>
+      </div>
+    </div>
+
+    <!-- Released Apps Section -->
+    <section class="section container" id="apps">
+      <div class="section-head reveal">
+        <span class="section-tag">RELEASED APPS</span>
+        <h2 class="section-title">リリース中のアプリ</h2>
+        <p class="section-desc">
+          現在 App Store で公開している SHIRASU STUDIO のアプリです。今後もみんなが楽しめる新作ゲーム・アプリを続々と開発していきます。
+        </p>
+      </div>
+
+      <div class="apps-showcase">
+        <!-- Main Released App: 刹那-SETSUNA- -->
+        <article class="featured-app-card spotlight-card reveal reveal-scale">
+          <div class="featured-app-left">
+            <div class="app-card-top">
+              <img
+                src="assets/setsuna-icon.jpg"
+                alt="刹那-SETSUNA- アプリアイコン"
+                class="app-icon-img"
+              />
+              <div class="badge-group">
+                <span class="app-badge badge-live">App Store 配信中</span>
+                <span class="app-badge">無料 / iOS</span>
+                <span class="app-badge">アクション</span>
+              </div>
+            </div>
+
+            <h3>刹那-SETSUNA-</h3>
+            <p class="app-tagline">
+              上下左右のスワイプだけで挑む、緊迫のサムライ「ジャスト回避」アクション！敵の斬撃ラインと収縮リングが重なる"その刹那"を見切り、一閃のカウンターを叩き込め！
+            </p>
+
+            <ul class="app-features">
+              <li>片手スワイプの直感操作 ＆ ギリギリ回避で「極・刹那!!」が炸裂</li>
+              <li>5連続JUSTで「覚醒無双（OVERDRIVE）」＆ 怒涛の連撃コンボ</li>
+              <li>全三章・十二幕のボス討伐 ＆ 制覇で解放される「サバイバルモード」</li>
+            </ul>
+
+            <div class="featured-app-actions">
+              <a
+                href="https://apps.apple.com/jp/app/%E5%88%B9%E9%82%A3-setsuna/id6843260468"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34"/></svg>
+                <span>App Store でダウンロード</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="featured-app-gallery" id="setsunaGallery">
+            <button type="button" class="ss-thumb" data-full="assets/setsuna-ss1.jpg" aria-label="スクリーンショット1を拡大">
+              <img src="assets/setsuna-ss1.jpg" alt="刹那-SETSUNA- スクリーンショット1" loading="lazy" />
+            </button>
+            <button type="button" class="ss-thumb" data-full="assets/setsuna-ss2.jpg" aria-label="スクリーンショット2を拡大">
+              <img src="assets/setsuna-ss2.jpg" alt="刹那-SETSUNA- スクリーンショット2" loading="lazy" />
+            </button>
+            <button type="button" class="ss-thumb" data-full="assets/setsuna-ss3.jpg" aria-label="スクリーンショット3を拡大">
+              <img src="assets/setsuna-ss3.jpg" alt="刹那-SETSUNA- スクリーンショット3" loading="lazy" />
+            </button>
+          </div>
+        </article>
+
+        <!-- Coming Next Card -->
+        <article class="app-card upcoming-card spotlight-card reveal reveal-right delay-1">
+          <div class="app-card-top">
+            <div class="app-icon icon-aurora">
+              <svg viewBox="0 0 36 36" fill="none">
+                <path d="M18 9v18M9 18h18" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="app-badge">開発中</span>
+          </div>
+          <h3>Next Game &amp; App</h3>
+          <p class="app-tagline">
+            新しいゲームや便利なアプリのアイデアを日々形にしています。次回作のリリースもどうぞお楽しみに！
+          </p>
+          <div class="app-card-footer">
+            <a href="#contact" class="app-link">
+              <span>ご要望・アイデアを送る</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bento Grid: Craft & Philosophy -->
+    <section class="section container" id="craft">
+      <div class="section-head reveal">
+        <span class="section-tag">OUR CRAFT</span>
+        <h2 class="section-title">ものづくりのこだわり</h2>
+        <p class="section-desc">
+          ゲームもアプリも、「触っていて気持ちいい」「また開きたくなる」体験を目指して丁寧に開発しています。
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bento-wide spotlight-card reveal reveal-left">
+          <div class="bento-label">01 / FUN FOR EVERYONE</div>
+          <h3>みんながすぐ楽しめるシンプルさ</h3>
+          <p>
+            難しい説明を読まなくても、アプリを開いた瞬間に直感的に遊べる・使えることを第一に考えています。子どもから大人まで、ひとりでも友達や家族と一緒でも楽しめるゲームやアプリを目指しています。
+          </p>
+          <div class="tech-pills">
+            <span>Swift</span>
+            <span>SwiftUI</span>
+            <span>UIKit</span>
+            <span>SpriteKit</span>
+            <span>Core Haptics</span>
+            <span>Game Center</span>
+          </div>
+        </div>
+
+        <div class="bento-card spotlight-card reveal reveal-right delay-1">
+          <div class="bento-label">02 / SAFETY &amp; PRIVACY</div>
+          <h3>安心して使える設計</h3>
+          <p>
+            不要なデータ収集を行わず、プライバシーを尊重した設計を心がけています。どなたでも安心して長くお楽しみいただけます。
+          </p>
+          <div class="shield-badge">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span>Privacy-First Design</span>
+          </div>
+        </div>
+
+        <div class="bento-card spotlight-card reveal reveal-left delay-1">
+          <div class="bento-label">03 / TACTILE FEEL</div>
+          <h3>心地よい手触りと演出</h3>
+          <p>
+            なめらかなアニメーションや心地よい振動（Haptics）、サウンドの細部までこだわり、操作するだけで楽しい感覚を大切にしています。
+          </p>
+        </div>
+
+        <div class="bento-card bento-wide spotlight-card reveal reveal-right delay-2">
+          <div class="bento-label">04 / CONTINUOUS UPDATE</div>
+          <h3>ユーザーの声と一緒に育てる</h3>
+          <p>
+            リリースして終わりではなく、遊んでくださった方々の感想やレビューを大切にしながら、より楽しく使いやすいアプリへと継続的にアップデートしていきます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Developer Section -->
+    <section class="section container" id="about">
+      <div class="about-panel spotlight-card reveal reveal-scale">
+        <div class="about-avatar">
+          <div class="about-logo-card">
+            <img src="log.jpeg" alt="SHIRASU STUDIO ロゴ" class="about-logo-img" />
+          </div>
+        </div>
+        <div class="about-body">
+          <span class="section-tag">ABOUT THE DEVELOPER</span>
+          <h2>SHIRASU STUDIO</h2>
+          <p>
+            日本を拠点に、みんなが楽しめるゲームや iOS アプリを企画・デザイン・開発しているインディースタジオです。「ちょっとした空き時間が楽しくなる」「誰かと共有したくなる」そんなプロダクトをひとつずつ丁寧に作っています。
+          </p>
+          <p>
+            遊んでみたご感想や「こんな機能・ゲームがあったら面白い！」というアイデアも大歓迎です。ぜひお気軽にご連絡ください。
+          </p>
+          <div class="social-row">
+            <a href="https://apps.apple.com/jp/app/%E5%88%B9%E9%82%A3-setsuna/id6843260468" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34"/></svg>
+              <span>App Store (刹那-SETSUNA-)</span>
+            </a>
+            <!-- <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>GitHub</span>
+            </a> -->
+            <!-- <a href="https://x.com/" target="_blank" rel="noopener noreferrer" class="social-chip">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X (Twitter)</span>
+            </a> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support & Contact Section -->
+    <section class="section container" id="contact">
+      <div class="contact-box reveal reveal-scale">
+        <span class="section-tag">SUPPORT &amp; CONTACT</span>
+        <h2>お問い合わせ・サポート</h2>
+        <p>
+          アプリの不具合報告、ご感想・ご要望、その他のお問い合わせはメールにて受け付けています。<br />
+          通常 2 営業日以内にご返信いたします。
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:daisuke.tsurimoto@gmail.com" class="btn btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            <span>daisuke.tsurimoto@gmail.com</span>
+          </a>
+          <button type="button" class="btn btn-secondary" id="openPrivacyBtn">
+            <span>プライバシーポリシー</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="log.jpeg" alt="SHIRASU STUDIO" class="footer-logo" />
+        <span>© <span id="year">2026</span> SHIRASU STUDIO. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#apps">アプリ</a>
+        <a href="#craft">こだわり</a>
+        <a href="#about">開発者について</a>
+        <button type="button" class="text-btn" id="footerPrivacyBtn">プライバシーポリシー</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Screenshot Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="スクリーンショット拡大表示" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close lightbox-close" id="closeLightboxBtn" aria-label="閉じる">✕</button>
+      <img src="" alt="スクリーンショット拡大" id="lightboxImg" class="lightbox-img" />
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal (App Store Connect Ready) -->
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="privacyTitle">プライバシーポリシー</h3>
+        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-content">
+        <p class="modal-updated">最終更新日: 2026年</p>
+        <h4>1. 個人情報の収集について</h4>
+        <p>
+          SHIRASU STUDIO が提供するアプリは、ユーザーのプライバシーを最大限に尊重します。特別な記載がない限り、個人を特定できる情報を外部サーバーへ収集・送信することはありません。
+        </p>
+        <h4>2. 端末内および iCloud へのデータ保存</h4>
+        <p>
+          アプリ内で保存されるスコアや設定データ等は、お使いの端末内またはユーザーご自身の Apple iCloud アカウントに保存され、開発者がその内容にアクセスすることはありません。
+        </p>
+        <h4>3. 解析・クラッシュレポートについて</h4>
+        <p>
+          アプリの品質向上および不具合修正のため、Apple 標準の匿名クラッシュログや診断情報のみを参照する場合があります。
+        </p>
+        <h4>4. お問い合わせ</h4>
+        <p>
+          本プライバシーポリシーに関するご質問は、<code>daisuke.tsurimoto@gmail.com</code> までご連絡ください。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
